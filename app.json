@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Recipely",
+    "slug": "recipely",
+    "version": "1.0.0",
+    "scheme": "recipely",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "bundleIdentifier": "cc.recipely.app"
+    },
+    "android": {
+      "package": "cc.recipely.app"
+    },
+    "plugins": ["expo-router", "expo-secure-store"]
+  }
+}
